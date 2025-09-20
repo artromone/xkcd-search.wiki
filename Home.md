@@ -1,4 +1,4 @@
-# Проект: xkcd-search
+# $${\color{yellow}Проект: xkcd-search}$$
 
 <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/5a83fa8f-5328-4f2f-8043-d88480611b73" />
 
